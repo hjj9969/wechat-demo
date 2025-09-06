@@ -1,11 +1,19 @@
 <!--index.wxml-->
 <navigation-bar title="timi" back="{{false}}" color="black" background="#FFF"></navigation-bar>
 <scroll-view class="scrollarea" scroll-y type="list">
+  <view>
+    <image style="height: 100px;width: 100px;display: block;" src="{{url}}"></image>
+  </view>
   <view class="container">
     {{msg}}
     <button bind:tap="getUserInfo" type="primary">获取用户信息</button>
+    {{nickName}}
+    {{code}}
   </view>
   <view>
-  
+    <button bind:tap="wxLogin" type="warn">微信登录</button>
+  </view>
+  <view>
+  <button bind:tap="sendRequest">发送请求</button>
   </view>
 </scroll-view>
